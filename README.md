@@ -29,7 +29,7 @@ Sitio personal (currículum/portfolio) publicado con **GitHub Pages**.
 
 ## Personalizar
 - Edita `index.html` con tu info real (nombre, bio, proyectos, enlaces).
-- Reemplaza las imágenes en `images/` (`profile.jpg`, `project1.jpg`, `project2.jpg`, `project3.jpg`).
+- Reemplaza las imágenes en `images/` (`profile.jpg`, `project1.jpg`, `project2.jpg`, `project3.jpg`, `project4.jpg`).
 - Actualiza los enlaces de demo/código de cada proyecto.
 - Para el formulario de contacto, conecta un servicio como Formspree o EmailJS.
 
