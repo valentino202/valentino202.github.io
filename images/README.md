@@ -1,8 +1,11 @@
-# Images
+# Imágenes
 
-Coloca aquí tus imágenes con estos nombres (o actualiza las rutas en index.html):
+Estructura por proyecto (cada carpeta es una galería que se abre al hacer clic):
 
-- `profile.jpg` — tu foto de perfil (cuadrada, recomendado 512x512)
-- `project1.jpg`, `project2.jpg`, `project3.jpg` — capturas de tus proyectos (16:9)
+- `perfil.jpg` — foto de perfil (cuadrada)
+- `invasion51/img1.png ... img7.png`
+- `ama-manchakuychu/img1.png ... img7.png`
+- `war-of-the-depins/img1.png ... img9.png`
+- `reaction-domino/img1.png ... img6.png`
 
-Formatos soportados: JPG, PNG, WebP, SVG.
+Para agregar más imágenes a un proyecto, colócalas en su carpeta como `imgN.png` y actualiza el `count` en `js/script.js`.

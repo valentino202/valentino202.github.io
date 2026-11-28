@@ -48,7 +48,7 @@
         </div>
         <div class="hero-photo">
           <div class="photo-ring">
-            <img src="images/profile.jpg" alt="Foto de Valentino" onerror="this.style.display='none';this.parentElement.classList.add('placeholder');" />
+            <img src="images/perfil.jpg" alt="Foto de Valentino" onerror="this.style.display='none';this.parentElement.classList.add('placeholder');" />
           </div>
         </div>
       </div>
@@ -92,11 +92,12 @@
         <div class="projects-grid">
           <!-- Project 1 -->
           <article class="project-card">
-            <div class="project-img">
-              <img src="images/project1.jpg" alt="Proyecto Unity 1" onerror="this.parentElement.classList.add('placeholder-img');" />
+            <div class="project-img gallery-trigger" data-project="invasion51" title="Ver galería">
+              <img src="images/invasion51/img1.png" alt="Invasion 51" onerror="this.parentElement.classList.add('placeholder-img');" />
+              <span class="gallery-badge">Ver galería (7)</span>
             </div>
             <div class="project-body">
-              <h3>Proyecto Unity 1</h3>
+              <h3>Invasion 51</h3>
               <p>Descripción del juego: género, mecánica principal y objetivo del jugador.</p>
               <div class="tags">
                 <span>Unity</span><span>C#</span><span>Diseño de mecánicas</span>
@@ -109,11 +110,12 @@
           </article>
           <!-- Project 2 -->
           <article class="project-card">
-            <div class="project-img">
-              <img src="images/project2.jpg" alt="Proyecto Unity 2" onerror="this.parentElement.classList.add('placeholder-img');" />
+            <div class="project-img gallery-trigger" data-project="ama-manchakuychu" title="Ver galería">
+              <img src="images/ama-manchakuychu/img1.png" alt="Ama_Manchakuychu" onerror="this.parentElement.classList.add('placeholder-img');" />
+              <span class="gallery-badge">Ver galería (7)</span>
             </div>
             <div class="project-body">
-              <h3>Proyecto Unity 2</h3>
+              <h3>Ama_Manchakuychu</h3>
               <p>Descripción del juego: género, mecánica principal y objetivo del jugador.</p>
               <div class="tags">
                 <span>Unity</span><span>Arte 2D/3D</span><span>UI</span>
@@ -126,11 +128,12 @@
           </article>
           <!-- Project 3 -->
           <article class="project-card">
-            <div class="project-img">
-              <img src="images/project3.jpg" alt="Proyecto Unity 3" onerror="this.parentElement.classList.add('placeholder-img');" />
+            <div class="project-img gallery-trigger" data-project="war-of-the-depins" title="Ver galería">
+              <img src="images/war-of-the-depins/img1.png" alt="War_of_The_Depins" onerror="this.parentElement.classList.add('placeholder-img');" />
+              <span class="gallery-badge">Ver galería (9)</span>
             </div>
             <div class="project-body">
-              <h3>Proyecto Unity 3</h3>
+              <h3>War_of_The_Depins</h3>
               <p>Descripción del juego: género, mecánica principal y objetivo del jugador.</p>
               <div class="tags">
                 <span>Unity</span><span>IA en gameplay</span><span>Prototipo</span>
@@ -143,11 +146,12 @@
           </article>
           <!-- Project 4 -->
           <article class="project-card">
-            <div class="project-img">
-              <img src="images/project4.jpg" alt="Proyecto Unity 4" onerror="this.parentElement.classList.add('placeholder-img');" />
+            <div class="project-img gallery-trigger" data-project="reaction-domino" title="Ver galería">
+              <img src="images/reaction-domino/img1.png" alt="Reaction Domino" onerror="this.parentElement.classList.add('placeholder-img');" />
+              <span class="gallery-badge">Ver galería (6)</span>
             </div>
             <div class="project-body">
-              <h3>Proyecto Unity 4</h3>
+              <h3>Reaction Domino</h3>
               <p>Descripción del juego: género, mecánica principal y objetivo del jugador.</p>
               <div class="tags">
                 <span>Unity</span><span>Dirección de arte</span><span>Level design</span>
@@ -200,6 +204,18 @@
       <p>© <span id="year"></span> Valentino. Diseño de videojuegos.</p>
     </div>
   </footer>
+
+  <!-- Lightbox galería -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Cerrar">×</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Anterior">‹</button>
+    <div class="lb-stage">
+      <img id="lbImg" src="" alt="" />
+    </div>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Siguiente">›</button>
+    <div class="lb-counter" id="lbCounter"></div>
+    <div class="lb-thumbs" id="lbThumbs"></div>
+  </div>
 
   <script src="js/script.js"></script>
 </body>

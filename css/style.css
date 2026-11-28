@@ -134,6 +134,51 @@ img { max-width: 100%; display: block; }
 .footer { padding: 30px 0; border-top: 1px solid var(--border); text-align: center; color: var(--muted); font-size: .9rem; }
 
 /* Responsive */
+/* Gallery trigger */
+.gallery-trigger { position: relative; cursor: pointer; }
+.gallery-trigger img { transition: transform .25s, filter .25s; }
+.gallery-trigger:hover img { transform: scale(1.03); filter: brightness(.85); }
+.gallery-badge {
+  position: absolute; bottom: 8px; right: 8px;
+  background: rgba(0,0,0,.6); color: #fff; font-size: .75rem; font-weight: 600;
+  padding: 4px 10px; border-radius: 999px; backdrop-filter: blur(4px);
+  pointer-events: none;
+}
+
+/* Lightbox */
+.lightbox {
+  position: fixed; inset: 0; z-index: 100;
+  background: rgba(5,8,16,.92); backdrop-filter: blur(6px);
+  display: none; align-items: center; justify-content: center;
+  flex-direction: column; padding: 20px;
+}
+.lightbox.open { display: flex; }
+.lb-stage { max-width: 90vw; max-height: 70vh; display: flex; align-items: center; justify-content: center; }
+.lb-stage img { max-width: 100%; max-height: 70vh; object-fit: contain; border-radius: 10px; box-shadow: 0 20px 60px rgba(0,0,0,.6); }
+.lb-close {
+  position: absolute; top: 16px; right: 24px; background: none; border: none;
+  color: #fff; font-size: 2.2rem; cursor: pointer; line-height: 1;
+}
+.lb-nav {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.15);
+  color: #fff; font-size: 2rem; width: 46px; height: 46px; border-radius: 50%;
+  cursor: pointer; display: flex; align-items: center; justify-content: center;
+}
+.lb-prev { left: 16px; }
+.lb-next { right: 16px; }
+.lb-nav:hover { background: rgba(108,140,255,.3); }
+.lb-counter { color: var(--muted); margin-top: 10px; font-size: .9rem; }
+.lb-thumbs {
+  display: flex; gap: 8px; margin-top: 12px; overflow-x: auto; max-width: 90vw; padding: 4px;
+}
+.lb-thumbs img {
+  width: 60px; height: 40px; object-fit: cover; border-radius: 6px; cursor: pointer;
+  border: 2px solid transparent; opacity: .6; transition: opacity .2s, border-color .2s;
+}
+.lb-thumbs img.active { border-color: var(--accent); opacity: 1; }
+.lb-thumbs img:hover { opacity: 1; }
+
 @media (max-width: 768px) {
   .hero-inner, .about-grid { grid-template-columns: 1fr; }
   .hero-photo { order: -1; }
