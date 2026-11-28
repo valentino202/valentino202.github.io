@@ -19,10 +19,10 @@ form.addEventListener('submit', (e) => {
 
 // Lightbox galería por proyecto
 const galleries = {
-  'invasion51': { title: 'Invasion 51', count: 7 },
+  'invasion51': { title: 'Invasion 51', count: 9 },
   'ama-manchakuychu': { title: 'Ama_Manchakuychu', count: 7 },
-  'war-of-the-depins': { title: 'War_of_The_Depins', count: 9 },
-  'reaction-domino': { title: 'Reaction Domino', count: 6 },
+  'war-of-the-depins': { title: 'War_of_The_Depins', count: 4 },
+  'reaction-domino': { title: 'Reaction Domino', count: 9 },
 };
 
 function imagesFor(project) {
